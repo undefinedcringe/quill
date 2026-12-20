@@ -2,6 +2,9 @@
 name = "quill"
 version = "0.1.0"
 edition = "2024"
+description = "A Markdown reader and editor"
+license = "Unlicense"
+repository = "https://github.com/undefinedcringe/quill"
 
 [dependencies]
 eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow", "wayland", "x11", "accesskit", "persistence"] }

@@ -36,4 +36,4 @@ cargo run --release -- examples/tour.md
 
 ## License
 
-This project has no license, so no permission to reuse the code is given. The bundled Noto fonts are separate: they are under the SIL Open Font License 1.1, see [assets/fonts/LICENSE.txt](assets/fonts/LICENSE.txt).
+Quill is released into the public domain under the [Unlicense](LICENSE). The bundled Noto fonts are separate: they are under the SIL Open Font License 1.1, see [assets/fonts/LICENSE.txt](assets/fonts/LICENSE.txt).
